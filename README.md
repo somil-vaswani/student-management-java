@@ -44,7 +44,8 @@ java -cp out com.studentmanagement.ui.StudentManagementUI
 On Windows PowerShell, you can compile with:
 
 ```powershell
-Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName } | javac -d out -classpath out @-
+$sources = Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName }
+javac -d out $sources
 ```
 
 ## Data Files
