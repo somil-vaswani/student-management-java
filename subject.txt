@@ -1,0 +1,4 @@
+subject id : 111
+student name : oops
+student credits : 100
+

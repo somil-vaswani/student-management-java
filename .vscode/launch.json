@@ -1,0 +1,287 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "StringGen",
+            "request": "launch",
+            "mainClass": "StringGen",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Hack",
+            "request": "launch",
+            "mainClass": "Hack",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "PatternDiamond",
+            "request": "launch",
+            "mainClass": "PatternDiamond",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Circle",
+            "request": "launch",
+            "mainClass": "shapes.Circle",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "StudentManagementSystem",
+            "request": "launch",
+            "mainClass": "com.studentmanagement.core.StudentManagementSystem",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Doubl",
+            "request": "launch",
+            "mainClass": "Doubl",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "LinkedListImplementation",
+            "request": "launch",
+            "mainClass": "LinkedListImplementation",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Codechef",
+            "request": "launch",
+            "mainClass": "Codechef",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Queue",
+            "request": "launch",
+            "mainClass": "Queue",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "InfixInStack",
+            "request": "launch",
+            "mainClass": "InfixInStack",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "MyLinkedList",
+            "request": "launch",
+            "mainClass": "MyLinkedList",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Stacks",
+            "request": "launch",
+            "mainClass": "Stacks",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "GfG",
+            "request": "launch",
+            "mainClass": "GfG",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "UndergroundSystem",
+            "request": "launch",
+            "mainClass": "UndergroundSystem",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "MyRegex",
+            "request": "launch",
+            "mainClass": "MyRegex",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "TowerOfHanoi",
+            "request": "launch",
+            "mainClass": "TowerOfHanoi",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "Solution",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "PolyAdd",
+            "request": "launch",
+            "mainClass": "PolyAdd",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "PolySub",
+            "request": "launch",
+            "mainClass": "PolySub",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "PolyMul",
+            "request": "launch",
+            "mainClass": "PolyMul",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Mulpoly",
+            "request": "launch",
+            "mainClass": "Mulpoly",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "PolynomialAddition",
+            "request": "launch",
+            "mainClass": "PolynomialAddition",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Array",
+            "request": "launch",
+            "mainClass": "Array",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Digit",
+            "request": "launch",
+            "mainClass": "Digit",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Jio",
+            "request": "launch",
+            "mainClass": "Jio",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "LL",
+            "request": "launch",
+            "mainClass": "LL",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Leetcode",
+            "request": "launch",
+            "mainClass": "Leetcode",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "LibrarySystem",
+            "request": "launch",
+            "mainClass": "LibrarySystem",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Matrix",
+            "request": "launch",
+            "mainClass": "Matrix",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Msg",
+            "request": "launch",
+            "mainClass": "Msg",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Prime",
+            "request": "launch",
+            "mainClass": "Prime",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Printduplicate",
+            "request": "launch",
+            "mainClass": "Printduplicate",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "Remduplicate",
+            "request": "launch",
+            "mainClass": "Remduplicate",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "SortingArrays",
+            "request": "launch",
+            "mainClass": "SortingArrays",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "StudentManagementUI",
+            "request": "launch",
+            "mainClass": "com.studentmanagement.ui.StudentManagementUI",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "game",
+            "request": "launch",
+            "mainClass": "game",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "mainapp.MainApp",
+            "projectName": "src_3b92daa0"
+        },
+        {
+            "type": "java",
+            "name": "numbersgame",
+            "request": "launch",
+            "mainClass": "numbersgame",
+            "projectName": "src_3b92daa0"
+        }
+    ]
+}

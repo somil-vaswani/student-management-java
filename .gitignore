@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# Java build directories
+bin/
+out/
+target/
+build/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Runtime data
+*.log
